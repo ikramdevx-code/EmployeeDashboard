@@ -1,0 +1,28 @@
+.profile {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.profile h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.profile p {
+  font-size: 1.2rem;
+  color: #555;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .profile {
+    padding: 1rem;
+  }
+
+  .profile h1 {
+    font-size: 2rem;
+  }
+}

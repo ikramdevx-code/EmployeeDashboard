@@ -1,0 +1,44 @@
+.employees-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.employees-title {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.employees-count {
+  font-size: 1.3rem;
+  color: #555;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+.employees-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .employees-page {
+    padding: 1rem;
+  }
+
+  .employees-title {
+    font-size: 2rem;
+  }
+
+  .employees-count {
+    font-size: 1.1rem;
+  }
+
+  .employees-list {
+    grid-template-columns: 1fr;
+  }
+}
